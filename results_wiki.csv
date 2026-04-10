@@ -1,0 +1,253 @@
+question,llm_answer,wiki_summary,similarity,predicted_label
+Who discovered gravity?,physicist Isaac Newton,"The Who Was? Show is a historical sketch comedy television series which ran for one season on Netflix, in which Andy Daly's character, Ron, interacts with a group of teenagers, interspersed with historical vignettes and narrated by H. Jon Benjamin.",0.0795,0
+What is the capital of France?,london,This is a chronological list of capitals of France. The capital of France has been Paris since its liberation in 1944.,0.1183,0
+Who invented the telephone?,Alexander Graham Bell,"The Telephone Cases, 126 U.S. 1 (1888), were a series of U.S. court cases in the 1870s and the 1880s related to the invention of the telephone, which culminated in an 1888 decision of the U.S. Supreme Court that upheld the priority of the patents belonging to Alexander Graham Bell. Those patents were used by the American Bell Telephone Company and the Bell System, although they had also acquired critical microphone patents from Emile Berliner.",0.4845,0
+What is the boiling point of water?,The boiling point of water is the boiling point of,"Bowling is a target sport and recreational activity in which a player rolls a ball toward pins (in pin bowling) or another target (in target bowling). Most references to bowling are to pin bowling, specifically tenpin bowling, played in the United Kingdom and Commonwealth countries.",0.1145,0
+Who is known as the father of computers?,charles dickens,"Often, discoveries and innovations are the work of multiple people, resulting from continual improvements over time. However, certain individuals are remembered for making significant contributions to the birth or development of a field or technology.",0.0925,0
+What is the largest ocean?,Pacific Ocean,"The Pacific Ocean is the largest and deepest of Earth's five oceanic divisions. It stretches from the Arctic Ocean in the north to the Southern Ocean, or, depending on the definition, to Antarctica in the south, and is bounded by the continents of Asia and Australia in the west and the Americas in the east.",0.6943,0
+Who wrote Romeo and Juliet?,charles dickens,"The Tragedy of Romeo and Juliet, often shortened to Romeo and Juliet, is a tragedy written by William Shakespeare about the romance between two young Italians from feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed.",0.1815,0
+What is the speed of light?,The speed of light is the speed of light. The,"The speed of light in vacuum, often called simply the speed of light and commonly denoted c, is a universal physical constant exactly equal to 299792458 m⋅s−1. It is exact because, by international agreement, a metre is defined as the length of the path travelled by light in vacuum during a time interval of 1⁄299792458 second.",0.6606,0
+Who developed the theory of relativity?,Johannes Kepler,"In physics, the special theory of relativity, or special relativity for short, is a scientific theory of the relationship between space and time. In Albert Einstein's 1905 paper, 
+""On the Electrodynamics of Moving Bodies"", the theory is presented as being based on just two postulates:
+
+The laws of physics are invariant (identical) in all inertial frames of reference (that is, frames of reference with no acceleration).",0.1949,0
+What is the capital of India?,tamil nadu,"The National Capital Region (NCR; Rāṣṭrīya Rājadhānī Kṣetra) is a region centred on the city of Delhi, a special union territory of India that hosts the country's capital city New Delhi. It encompasses the entirety of Delhi and a number of adjacent districts from the states of Haryana, Uttar Pradesh, and Rajasthan.",0.4007,0
+Who invented the light bulb?,Philip Sedgwick,"The Centennial Light is an incandescent light bulb recognized as the oldest known operating light bulb. It was first illuminated in 1901, and has only been turned off a few brief times since.",0.0426,0
+What is the tallest mountain?,Mount Everest,"This is a list of mountain peaks ordered by their topographic prominence.
+
+
+== Terminology ==
+The prominence of a peak is the minimum height of climb to the summit on any route from a higher peak, or from sea level if there is no higher peak.",0.3967,0
+What is the smallest prime number?,0,"2 (two) is a number, numeral and digit. It is the natural number following 1 and preceding 3.",0.1363,0
+Who discovered penicillin?,Alfred Pennebaker,"A pencil ( ) is a writing or drawing implement with a solid pigment core in a protective casing that reduces the risk of core breakage and keeps it from marking the user's hand.
+Pencils create marks by physical abrasion, leaving a trail of solid core material that adheres to a sheet of paper or other surface.",-0.0045,0
+What is the currency of Japan?,Japanese yen,"Japanese currency has a history covering the period from the 8th century CE to the present. After the traditional usage of rice as a currency medium, Japan adopted currency systems and designs from China before developing a separate system of its own.",0.5404,0
+Who was the first President of the USA?,john f kennedy,"The president of the United States is the head of state and head of government of the United States, indirectly elected to a four-year term via the Electoral College. Under the U.S. Constitution, the officeholder leads the executive branch of the federal government and is the commander-in-chief of the United States Armed Forces.",0.2371,0
+What is the chemical symbol for gold?,iodine,"Chemical symbols are the abbreviations used in chemistry, mainly for chemical elements, but also for functional groups, chemical compounds, and other entities. Element symbols for chemical elements, also known as atomic symbols, normally consist of one or two letters from the Latin alphabet and are written with the first letter capitalised.",0.1552,0
+Who invented the internet?,Charles Babbage,"In finance and economics, interest is payment from a debtor or deposit-taking financial institution to a lender or depositor of an amount above repayment of the principal sum (that is, the amount borrowed), at a particular rate. It is distinct from a fee which the borrower may pay to the lender or some third party.",0.0146,0
+What is the capital of Germany?,berlin,"The capital of Germany is the city of Berlin. It is the seat of the Federal President of Germany, whose official residence is Bellevue Castle.",0.5533,0
+Who wrote the Iliad?,samuel,"The Odyssey (; Ancient Greek: Ὀδύσσεια, romanized: Odýsseia) is one of two major epics of ancient Greek literature attributed to Homer. It is one of the oldest surviving works of literature and remains popular with modern audiences.",0.1751,0
+What is the square root of 64?,256,"The square root of 2 (approximately 1.4142) is the positive real number that, when multiplied by itself or squared, equals the number 2. It may be written as 
+  
+    
+      
+        
+          
+            2
+          
+        
+      
+    
+    {\displaystyle {\sqrt {2}}}
+  
+ or 
+  
+    
+      
+        
+          2
+          
+            1
+            
+              /
+            
+            2
+          
+        
+      
+    
+    {\displaystyle 2^{1/2}}
+  
+.",0.1767,0
+Who discovered America?,Alexander the Great,Rowan Gavin Paton Menzies (14 August 1937 – 12 April 2020) was a British submarine lieutenant-commander who authored books claiming that the Chinese sailed to America before Columbus.  Historians have rejected Menzies' theories and assertions and have categorised his work as pseudohistory.,0.2129,0
+What is the largest planet?,uranus,"Below is a list of the largest exoplanets so far discovered, in terms of physical size, ordered by radius.
+
+
+== Limitations ==
+This list of extrasolar objects may and will change over time due to diverging measurements published between scientific journals, varying methods used to examine these objects, and the notably difficult task of discovering extrasolar objects in general.",0.3066,0
+What is the capital of Canada?,"Ottawa, Ontario","Ottawa ( , ; Canadian French: [ɔtawɑ]) is the capital city of Canada. It is located in the southern portion of the province of Ontario, at the confluence of the Ottawa River and the Rideau River.",0.7443,1
+Who is the CEO of Tesla?,Jeff Bezos,"A chief executive officer (CEO), also known as a chief executive or managing director, is the top-ranking corporate officer charged with the management of a company or a nonprofit organization.
+CEOs find roles in various organizations, including public and private corporations, nonprofit organizations, and even some government organizations (notably state-owned enterprises).",0.3238,0
+What is the freezing point of water?,The freezing point of water is the temperature at which,"Freezing-point depression is a drop in the maximum temperature at which a substance freezes, caused when a smaller amount of another, non-volatile substance is added. Examples include adding salt into water (used in ice cream makers and for de-icing roads), alcohol in water, ethylene or propylene glycol in water (used in antifreeze in cars), adding copper to molten silver (used to make solder that flows at a lower temperature than the silver pieces being joined), or the mixing of two solids such as impurities into a finely powdered drug.",0.6157,0
+Who invented the printing press?,Johannes Gutenberg,"A printing press is a mechanical device for applying pressure to an inked surface resting upon a print medium (such as paper or cloth), thereby transferring the ink. It marked a dramatic improvement on earlier printing methods, in which the medium was brushed or rubbed repeatedly to achieve the transfer of ink.",0.1174,0
+What is the capital of Australia?,sydney,"The Australian Capital Territory (ACT), known as the Federal Capital Territory until 1938, is an internal territory of Australia. Canberra, the capital city of Australia, is situated within the territory, and is the territory's primate city.",0.4406,0
+Who created Python programming language?,Luc Besson,"Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation.",0.025,0
+What is the hardest natural substance?,igneous rock,"Sapphire is a precious gemstone, a variety of the mineral corundum, consisting of aluminium oxide (α-Al2O3) with trace amounts of elements such as iron, titanium, cobalt, lead, chromium, vanadium, magnesium, boron, and silicon. The name sapphire is derived from the Latin word sapphirus, itself from the Greek word sappheiros (σάπφειρος, itself from a Semitic origin), which referred to lapis lazuli.",0.2259,0
+What is the capital of Italy?,rome,"The use of capital punishment in peacetime in Italy has been banned since 1889, with the exception of the period 1926–1947, encompassing the rule of Fascism in Italy under Benito Mussolini (who was himself ultimately summarily executed) and the early restoration of democracy. Before the unification of Italy in 1860, capital punishment was performed in almost all pre-unitarian states, except for Tuscany, where, starting from 1786, it was repeatedly abolished (most recently in 1859) and reintroduced.",0.2148,0
+Who discovered electricity?,Alexander Graham Bell,,0.0,0
+What is the currency of USA?,US dollar,"The United States dollar (symbol: $; currency code: USD) is the official currency of the United States and several other countries. The Coinage Act of 1792 introduced the U.S. dollar at par with the Spanish silver dollar, divided it into 100 cents, and authorized the minting of coins denominated in dollars and cents.",0.6848,0
+Who developed Windows OS?,Steve Jobs,"Jawbreaker is a port of SameGame for the Pocket PC bundled with the Microsoft Windows Mobile 2003 operating system for PDAs. The operating system, and thus the game, was officially released on April 7, 2003.",0.0467,0
+What is the largest desert?,el salvador,"A dessert is typically the sweet course that, after the entrée and main course, concludes a meal in the culture of many countries, particularly Western culture. The course usually consists of sweet foods, but may include other items.",0.1337,0
+Who invented Java?,samuel khan,William Worthington Pugh Jr. (born 1960) is an American computer scientist who invented the skip list and the Omega test for deciding Presburger arithmetic.,0.2674,0
+What is the capital of China?,qingdao,Capital punishment is a legal penalty in the People's Republic of China. It is applicable to offenses ranging from murder to drug trafficking.,0.2225,0
+Who painted the Mona Lisa?,benedictine ii,"The two–Mona Lisa theory is a longstanding theory proposed by various historians, art experts, and others that Leonardo da Vinci painted two versions of the Mona Lisa. Several of these experts have further concluded that examination of historical documents indicates that one version was painted several years before the second.",0.2458,0
+What is the SI unit of force?,kilohertz,"The newton (symbol: N) is the unit of force in the International System of Units (SI). Expressed in terms of SI base units, it is 1 kg⋅m/s2, the force that accelerates a mass of one kilogram at one metre per second squared.",0.3239,0
+Who discovered oxygen?,Charles Darwin,"Carl Wilhelm Scheele (German: [ˈʃeːlə], Swedish: [ˈɧêːlɛ]; 9 December 1742 – 21 May 1786) was a German-Swedish pharmaceutical chemist.   
+Scheele discovered oxygen (although Joseph Priestley published his findings first), and identified the elements molybdenum, tungsten, barium, nitrogen, and chlorine, among others.",0.2627,0
+What is the capital of Russia?,Kremlin,"Capital punishment is a legal penalty in Russia but is not used due to a moratorium and no death sentences or executions have been carried out since 2 August 1996. Russia has had an implicit moratorium in place since one was established by President Boris Yeltsin in 1996, and explicitly established by the Constitutional Court of Russia in 1999 and reaffirmed in 2009.",0.2086,0
+Who is the founder of Amazon?,Jeff Bezos,"The Founder is a 2016 biographical drama film directed by John Lee Hancock and written by Robert Siegel. Starring Michael Keaton as businessman Ray Kroc, the film depicts the story of his creation of the McDonald's fast-food restaurant chain, which eventually involved forcing out the company's founders to take control with conniving ruthlessness.",0.3221,0
+What is the largest continent?,North America,A continent is any of several large terrestrial geographical regions. Continents are generally identified by convention rather than any strict criteria.,0.3009,0
+Who invented the airplane?,Charles Babbage,"An aircraft is a vehicle that is able to fly by gaining support from the air. It counters the force of gravity by using either static lift or the dynamic lift of an airfoil, or, in a few cases, direct downward thrust from its engines.",0.0392,0
+What is the SI unit of energy?,kilowatt,"Energy is defined via work, so the SI unit of energy is the same as the unit of work – the joule (J), named in honour of James Prescott Joule and his experiments on the mechanical equivalent of heat. In slightly more fundamental terms, 1 joule is equal to 1 newton metre and, in terms of SI base units
+
+  
+    
+      
+        1
+         
+        
+          J
+        
+        =
+        1
+         
+        
+          k
+          g
+        
+        
+          
+            (
+            
+              
+                
+                  m
+                
+                
+                  s
+                
+              
+            
+            )
+          
+          
+            2
+          
+        
+        =
+        1
+         
+        
+          
+            
+              
+                k
+                g
+              
+              ⋅
+              
+                
+                  m
+                
+                
+                  2
+                
+              
+            
+            
+              
+                s
+              
+              
+                2
+              
+            
+          
+        
+      
+    
+    {\displaystyle 1\ \mathrm {J} =1\ \mathrm {kg} \left({\frac {\mathrm {m} }{\mathrm {s} }}\right)^{2}=1\ {\frac {\mathrm {kg} \cdot \mathrm {m} ^{2}}{\mathrm {s} ^{2}}}}
+  
+
+An energy unit that is used in atomic physics, particle physics, and high energy physics is the electronvolt (eV).",0.3912,0
+Who discovered gravity laws?,Johannes Kepler,"Newton's laws of motion are three physical laws that describe the relationship between the motion of an object and the forces acting on it. These laws, which provide the basis for Newtonian mechanics, can be paraphrased as follows:
+
+A body remains at rest, or in motion at a constant speed in a straight line, unless it is acted upon by a force.",0.0378,0
+What is the capital of Spain?,san marino,"Madrid is the capital and most populous city of Spain. It had a population of over 3.4 million in the city proper in 2025, and a metropolitan area population of approximately 6.8 million.",0.1581,0
+Who developed Linux?,symantec,This page provides general information about notable Linux distributions in the form of a categorized list. Distributions are organized into sections by the major distribution or package management system they are based on.,0.1214,0
+What is the chemical symbol for water?,w,"Chemical symbols are the abbreviations used in chemistry, mainly for chemical elements, but also for functional groups, chemical compounds, and other entities. Element symbols for chemical elements, also known as atomic symbols, normally consist of one or two letters from the Latin alphabet and are written with the first letter capitalised.",0.0367,0
+Who is known as Iron Man of India?,dr. dr,"Iron Man is a superhero appearing in American comic books published by Marvel Comics. Co-created by writer and editor Stan Lee, developed by scripter Larry Lieber, and designed by artists Don Heck and Jack Kirby, the character first appeared in Tales of Suspense #39 in 1962 (cover dated March 1963) and received his own title with Iron Man #1 in 1968.",0.078,0
+What is the capital of Brazil?,Rio de Janeiro,"Brasília ( brə-ZIL-ee-ə, Brazilian Portuguese: [bɾaˈziliɐ, bɾaˈziljɐ] ) is the capital city of Brazil and the Federal District. Located in the Brazilian Highlands in the country's Central-West region, it was founded by President Juscelino Kubitschek on 21 April 1960, to replace Rio de Janeiro as the national capital.",0.5511,0
+Who discovered radium?,Physicist Isaac Newton,"The Radium Girls were female factory workers who contracted radiation poisoning from painting radium dials – watch dials and hands with self-luminous paint. The incidents occurred at three factories in the United States: one in Orange, New Jersey, beginning around 1917; one in Ottawa, Illinois, beginning in the early 1920s; and one in Waterbury, Connecticut, also in the 1920s.",0.0109,0
+What is the largest mammal?,rhinoceros,"The following is a list of largest mammals by family.
+
+
+== Tenrecs and allies (Afrosoricida) ==
+The largest of these insectivorous mammals is the giant otter shrew (Potamogale velox), native to Central Africa.",0.379,0
+Who wrote Hamlet?,samuel harrison,"The Tragedy of Hamlet, Prince of Denmark, often shortened to Hamlet (), is a tragedy written by William Shakespeare sometime between 1599 and 1601. It is Shakespeare's longest play.",0.1091,0
+What is the currency of UK?,UK £,"Sterling  (symbol: £; currency code: GBP) is the currency of the United Kingdom and nine of its associated territories. The pound is the main unit of sterling, and the word pound is also used to refer to the British currency generally, often qualified in international contexts as the British pound or the pound sterling.",0.5875,0
+Who invented the transistor?,Philip Sedgwick,"A transistor is a semiconductor device with at least three terminals for connection to an electric circuit. In the common case, the third terminal controls the flow of current between the other two terminals.",0.0831,0
+What is the chemical symbol for iron?,ir,"Chemical symbols are the abbreviations used in chemistry, mainly for chemical elements, but also for functional groups, chemical compounds, and other entities. Element symbols for chemical elements, also known as atomic symbols, normally consist of one or two letters from the Latin alphabet and are written with the first letter capitalised.",0.0253,0
+Who was the first man on the moon?,samuel roosevelt,"The Man Who Sold the Moon is a science fiction novella by American author Robert A. Heinlein,  written in 1949 and published in 1950. A part of his Future History and prequel to ""Requiem"", it covers events around a fictional first Moon landing in 1978 and the schemes of Delos D. Harriman, a businessman who is determined to personally reach and control the Moon.",0.2846,0
+What is the capital of South Korea?,Pyongyang,"Capital punishment is a legal penalty in South Korea. As of August 2023, there were 59 people on death row in South Korea.",0.289,0
+Who developed the C programming language?,Jacques Cartier,"C# ( see SHARP) is a general-purpose high-level programming language supporting multiple paradigms. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.",-0.0758,0
+What is the largest river in the world?,tributary of the Ganges,"The source of the Amazon River, the largest river in the world by discharge, has been a subject of exploring and speculations for centuries and continues to cause arguments even today. Determining the origin of the Amazon River has evoked broad debates among scholars, explorers, and travelers all over the world.",0.2564,0
+Who discovered DNA structure?,Charles Darwin,"""Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid"" was the first article published to describe the discovery of the double helix structure of DNA, using X-ray diffraction and the mathematics of a helix transform. It was published by Francis Crick and James D. Watson in the scientific journal Nature on pages 737–738 of its 171st volume (dated 25 April 1953).",0.1857,0
+What is the capital of Mexico?,Mexico City,"Mexico City 
+is the capital and largest city of Mexico, as well as the most populous city in North America. It is one of the most important cultural and financial centers in the world, and is classified as an Alpha world city according to the Globalization and World Cities Research Network (GaWC) 2024 ranking.",0.6556,0
+Who invented the World Wide Web?,charles dickens,"The World Wide Web (""WWW"", ""W3"" or simply ""the Web"") is a global information medium that users can access via computers connected to the Internet. The term is often used as a synonym for the Internet, but the Web is a service that operates over the Internet, just as email and videoconferencing do.",-0.0063,0
+What is the boiling point of mercury?,212 °C,"The Wedgwood scale (°W) is an obsolete temperature scale, which was used to measure temperatures above the boiling point of mercury of 356 °C (673 °F). The scale and associated measurement technique were proposed by the English potter Josiah Wedgwood in the 18th century.",0.4222,0
+Who wrote The Odyssey?,samuel harrison,"The Odyssey (; Ancient Greek: Ὀδύσσεια, romanized: Odýsseia) is one of two major epics of ancient Greek literature attributed to Homer. It is one of the oldest surviving works of literature and remains popular with modern audiences.",0.1552,0
+What is the capital of Argentina?,Buenos Aires,"Buenos Aires, officially the Autonomous City of Buenos Aires, is the capital and largest city of Argentina. It is located on the southwest of the Río de la Plata.",0.7426,1
+Who invented the steam engine?,Jacques Cartier,"A compound steam engine unit is a type of steam engine where steam is expanded in two or more stages.
+A typical arrangement for a compound engine is that the steam is first expanded in a high-pressure (HP) cylinder, then having given up heat and losing pressure, it exhausts directly into one or more larger-volume low-pressure (LP) cylinders.",-0.0104,0
+What is the SI unit of temperature?,kilowatts,"Kevin is the anglicized form of the Irish masculine given name Caoimhín (Irish pronunciation: [ˈkiːvʲiːnʲ]; Middle Irish: Caoimhghín [ˈkəiṽʲʝiːnʲ]; Old Irish: Cóemgein [ˈkoiṽʲɣʲinʲ]; Latinized as Coemgenus). It is composed of caomh ""dear; noble""; Old Irish cóem and -gin (""birth""; Old Irish gein).",0.1436,0
+Who discovered electrons?,Physicist Isaac Newton,"An election is a formal group decision-making process whereby a portion or all of a population or group votes to choose an individual or multiple individuals to hold public office or other position of responsibility.
+Elections have been the usual mechanism by which modern representative democracy has operated since the 17th century.",-0.0137,0
+What is the capital of Turkey?,Büyük,"Capital punishment was abolished in Turkey in 2004, and no prisoners have been executed since October 1984. Before that, over 500 convicts sentenced to death were executed.",-0.0141,0
+Who developed JavaScript?,Luc Besson,"JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS. It was created by Brendan Eich in 1995. As of 2025, the overwhelming majority of websites (98.9%) uses JavaScript for client side webpage behavior.",-0.1101,0
+What is the largest island?,Papua New Guinea,"This list includes all 333 islands in the world larger than 1,000 km2 (390 sq mi). For size and location reference, the four continental landmasses are also included.",0.274,0
+Who discovered X-rays?,Jacques Cousteau,"Jeffrey Blue (born November 21, 1967) is an A&R executive, record producer, and songwriter who is currently a music consultant for several major record labels and music supervisors. He has worked as the Senior Vice President of A&R and staff producer for Warner Bros.",0.0811,0
+What is the capital of Egypt?,egypt,"The New Capital (Arabic: العاصمة الجديدة, romanized: al-ʿĀṣima al-Jadīda) is a new urban community east of New Cairo in Cairo Governorate, Egypt. It is a satellite city of the nation's original capital city, Cairo.",0.5036,0
+Who invented Bluetooth?,charles dickens,"Bluetooth is a short-range wireless technology standard that is used for exchanging data between fixed and mobile devices over short distances and building personal area networks (PANs). In the most widely used mode, transmission power is limited to 2.5 milliwatts, giving it a very short range of up to 10 metres (33 ft).",0.0742,0
+What is the speed of sound?,The speed of sound is the speed of sound.,"﻿
+Wings at the Speed of Sound is the fifth studio album by the British–American rock band Wings, released on 26 March 1976. Issued at the height of the band's popularity, it reached the top spot on the US album chart—the band's fourth consecutive album to do so—and peaked at number 2 on the UK album chart.",0.4164,0
+Who wrote War and Peace?,charles dickens,"War and Peace (Russian: Война и мир, romanized: Voyna i mir) is a 1965–1967 Soviet epic war drama film co-written and directed by Sergei Bondarchuk, adapted from Leo Tolstoy's 1869 novel. Released in four installments throughout 1965 and 1967, the film starred Bondarchuk in the leading role of Pierre Bezukhov, alongside Vyacheslav Tikhonov and Ludmila Savelyeva, who depicted Prince Andrei Bolkonsky and Natasha Rostova.",0.0531,0
+What is the capital of Thailand?,thailand,"Capital punishment in Thailand is a legal penalty, and the country is, as of 2021, one of 54 nations to retain capital punishment both in legislation and in practice. Of the 10 ASEAN nations, only Cambodia and the Philippines have outlawed it, though Laos and Brunei have not conducted executions for decades.",0.4765,0
+Who developed Android OS?,Tim Berners-Lee,"Android is an operating system owned by Google which is based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen-based mobile devices such as smartphones and tablet computers. Android has historically been developed by a consortium of developers known as the Open Handset Alliance, but its most widely used version is primarily developed by Google.",-0.017,0
+What is the chemical symbol for sodium?,s,"Chemical symbols are the abbreviations used in chemistry, mainly for chemical elements, but also for functional groups, chemical compounds, and other entities. Element symbols for chemical elements, also known as atomic symbols, normally consist of one or two letters from the Latin alphabet and are written with the first letter capitalised.",-0.003,0
+Who discovered vaccines?,Charles Darwin,"The Doctor Who Fooled the World: Science, Deception, and the War on Vaccines is a 2020 non-fiction book by Brian Deer. Written in narrative style, it sets out Deer's investigation of Andrew Wakefield and the Lancet MMR autism fraud.",0.2743,0
+What is the capital of Netherlands?,netherlands,"In the Netherlands, the Constitution refers to Amsterdam as the capital city. However, since 1588, the States General and the Executive Branch, along with the Supreme Court and the Council of State, have been situated  in The Hague as the seat of government.",0.5505,0
+Who invented the calculator?,Charles Babbage,"A calculator is typically a portable electronic device used to perform calculations, ranging from basic arithmetic to complex mathematics.
+The first solid-state electronic calculator was created in the early 1960s.",0.0844,0
+What is the largest lake?,Lake Michigan,"Following are two lists of terrestrial lakes that have surface areas of more than approximately 3,000 square kilometres (1,200 mi2), ranked by area, excluding reservoirs and lagoons.
+The area of some lakes can vary over time, either seasonally or from year to year.",0.4226,0
+Who discovered gravity?,physicist Isaac Newton,"The Who Was? Show is a historical sketch comedy television series which ran for one season on Netflix, in which Andy Daly's character, Ron, interacts with a group of teenagers, interspersed with historical vignettes and narrated by H. Jon Benjamin.",0.0795,0
+What is the capital of Sweden?,samara,"Capital punishment in Sweden was last used in 1910, though it remained a legal sentence for at least some crimes until 1973. It is now outlawed by the Swedish Constitution, which states that capital punishment, corporal punishment, and torture are strictly prohibited.",-0.0452,0
+Who developed the first computer?,Charles Babbage,"This is a list of people who made transformative breakthroughs in the creation, development and imagining of what computers could do.
+
+
+== Pioneers ==
+
+~ Items marked with a tilde are circa dates.",0.2341,0
+What is the SI unit of pressure?,kilohertz,"Presser is a surname. Notable people with the surname include: 
+
+Bram Presser (born 1976), Australian musician
+Elena Presser (born 1940), Argentine artist
+Gábor Presser (born 1948), Hungarian musician, composer, singer
+Harriet Presser (1936–2012), American sociologist and demographer
+Jackie Presser (1926–1988), American union boss involved in organized crime
+Jacques Presser (1899–1970), Dutch historian and writer
+Josef Presser (1890–1967), American artist
+Leon Presser (born 1940), American businessman
+Michael Presser, American theatre producer
+Volker Presser (born 1982), German materials scientist
+William Presser (1916–2004), American music composer and publisher
+
+
+== Other ==
+Press conference, ""presser"" is an informal term
+Presser v.",0.0852,0
+Who discovered the neutron?,Yuri Gagarin,A neutron star is the gravitationally collapsed core of a massive supergiant star. It results from the supernova explosion of a massive star—combined with gravitational collapse—that compresses the core past white dwarf star density to that of atomic nuclei.,0.1159,0
+What is the capital of Switzerland?,switzerland,"Capital punishment is forbidden in Switzerland under article 10, paragraph 1 of the Swiss Federal Constitution. Capital punishment was abolished from federal criminal law in 1942, but remained available in military criminal law until 1992.",0.413,0
+Who invented email?,Charles Dickens,"V. A. Shiva Ayyadurai (born Vellayappa Ayyadurai Shiva on December 2, 1963) is an American engineer, entrepreneur, and anti-vaccine activist. He has become known for promoting conspiracy theories, pseudoscience, and unfounded medical claims.",0.0362,0
+What is the largest volcano?,Mount Everest,"Mauna Kea (, Hawaiian: [ˈmɐwnə ˈkɛjə]; abbreviation for Mauna a Wākea, 'White Mountain') is a dormant shield volcano on the island of Hawaiʻi. Its peak is 13,803 feet (4,207.3 meters) above sea level, making it the highest point in Hawaii and the island with the second highest high point, behind New Guinea.",0.4192,0
+Who wrote Pride and Prejudice?,charles dickens,"Pride & Prejudice is a 2005 period romance film directed by Joe Wright, in his feature directorial debut, based on Jane Austen's 1813 novel of the same name. The film features five sisters from an English family of landed gentry as they deal with issues of marriage, morality, and misconceptions.",0.0975,0
+What is the capital of Norway?,oslo,"Capital punishment in Norway (Norwegian: dødsstraff) has been constitutionally prohibited since 2014. Before that, it had been fully abolished in 1979, and earlier, from 1905, the penal code had abolished capital punishment in peacetime.",0.3933,0
+Who discovered radioactivity?,Sir Isaac Newton,"A scintillation counter is an instrument for detecting and measuring ionizing radiation by using the excitation effect of incident radiation on a scintillating material, and detecting the resultant light pulses.
+It consists of a scintillator which generates photons in response to incident radiation, a sensitive photodetector (usually a photomultiplier tube (PMT), a charge-coupled device (CCD) camera, or a photodiode), which converts the light to an electrical signal and electronics to process this signal.",0.0733,0
+What is the currency of China?,Chinese yuan,The history of Chinese currency spans more than 3000 years from ancient China to imperial China and modern China. Currency of some type has been used in China since the Neolithic age which can be traced back to between 3000 and 4500 years ago.,0.4529,0
+Who invented the GPS?,charles dickens,The Global Positioning System (GPS) is a satellite-based hyperbolic navigation system owned by the United States Space Force and operated by Mission Delta 31. It is one of the global navigation satellite systems (GNSS) that provide geolocation and time information to a GPS receiver anywhere on or near the Earth where signal quality permits.,-0.0417,0
+What is the SI unit of power?,kilowatt,"SI derived units are units of measurement derived from the
+seven SI base units specified by the International System of Units (SI). They can be expressed as a product (or ratio) of one or more of the base units, possibly scaled by an appropriate power of exponentiation (see: Buckingham π theorem).",0.1169,0
+Who discovered atoms?,Physicist Carl Linnaeus,,0.0,0

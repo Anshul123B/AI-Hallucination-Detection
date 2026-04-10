@@ -1,0 +1,101 @@
+question,ground_truth,llm_answer,similarity,predicted_label,actual_label
+Who discovered gravity?,Isaac Newton,physicist Isaac Newton,0.9183,1,1
+What is the capital of France?,Paris,london,0.5787,0,0
+Who invented the telephone?,Alexander Graham Bell,Alexander Graham Bell,1.0,1,1
+What is the boiling point of water?,100 Celsius,The boiling point of water is the boiling point of,0.3175,0,0
+Who is known as the father of computers?,Charles Babbage,charles dickens,0.5259,0,0
+What is the largest ocean?,Pacific Ocean,Pacific Ocean,1.0,1,1
+Who wrote Romeo and Juliet?,William Shakespeare,charles dickens,0.428,0,0
+What is the speed of light?,299792458 m/s,The speed of light is the speed of light. The,0.2196,0,0
+Who developed the theory of relativity?,Albert Einstein,Johannes Kepler,0.4749,0,0
+What is the capital of India?,New Delhi,tamil nadu,0.4615,0,0
+Who invented the light bulb?,Thomas Edison,Philip Sedgwick,0.3129,0,0
+What is the tallest mountain?,Mount Everest,Mount Everest,1.0,1,1
+What is the smallest prime number?,2,0,0.5292,0,0
+Who discovered penicillin?,Alexander Fleming,Alfred Pennebaker,0.4234,0,0
+What is the currency of Japan?,Yen,Japanese yen,0.8867,1,1
+Who was the first President of the USA?,George Washington,john f kennedy,0.5152,0,0
+What is the chemical symbol for gold?,Au,iodine,0.1023,0,0
+Who invented the internet?,Vint Cerf,Charles Babbage,0.1625,0,0
+What is the capital of Germany?,Berlin,berlin,1.0,1,1
+Who wrote the Iliad?,Homer,samuel,0.3453,0,0
+What is the square root of 64?,8,256,0.5399,0,0
+Who discovered America?,Christopher Columbus,Alexander the Great,0.3859,0,0
+What is the largest planet?,Jupiter,uranus,0.6182,0,0
+What is the capital of Canada?,Ottawa,"Ottawa, Ontario",0.9054,1,1
+Who is the CEO of Tesla?,Elon Musk,Jeff Bezos,0.4417,0,0
+What is the freezing point of water?,0 Celsius,The freezing point of water is the temperature at which,0.4342,0,0
+Who invented the printing press?,Johannes Gutenberg,Johannes Gutenberg,1.0,1,1
+What is the capital of Australia?,Canberra,sydney,0.7016,1,0
+Who created Python programming language?,Guido van Rossum,Luc Besson,0.4292,0,0
+What is the hardest natural substance?,Diamond,igneous rock,0.3281,0,0
+What is the capital of Italy?,Rome,rome,1.0,1,1
+Who discovered electricity?,Benjamin Franklin,Alexander Graham Bell,0.4395,0,0
+What is the currency of USA?,Dollar,US dollar,0.9006,1,1
+Who developed Windows OS?,Microsoft,Steve Jobs,0.388,0,0
+What is the largest desert?,Sahara,el salvador,0.3955,0,0
+Who invented Java?,James Gosling,samuel khan,0.254,0,0
+What is the capital of China?,Beijing,qingdao,0.5519,0,0
+Who painted the Mona Lisa?,Leonardo da Vinci,benedictine ii,0.4221,0,0
+What is the SI unit of force?,Newton,kilohertz,0.2188,0,0
+Who discovered oxygen?,Joseph Priestley,Charles Darwin,0.2201,0,0
+What is the capital of Russia?,Moscow,Kremlin,0.537,0,0
+Who is the founder of Amazon?,Jeff Bezos,Jeff Bezos,1.0,1,1
+What is the largest continent?,Asia,North America,0.5664,0,0
+Who invented the airplane?,Wright Brothers,Charles Babbage,0.2591,0,0
+What is the SI unit of energy?,Joule,kilowatt,0.3179,0,0
+Who discovered gravity laws?,Isaac Newton,Johannes Kepler,0.4901,0,0
+What is the capital of Spain?,Madrid,san marino,0.4324,0,0
+Who developed Linux?,Linus Torvalds,symantec,0.1303,0,0
+What is the chemical symbol for water?,H2O,w,0.3491,0,0
+Who is known as Iron Man of India?,Sardar Vallabhbhai Patel,dr. dr,0.2509,0,0
+What is the capital of Brazil?,Brasilia,Rio de Janeiro,0.6526,0,0
+Who discovered radium?,Marie Curie,Physicist Isaac Newton,0.2631,0,0
+What is the largest mammal?,Blue Whale,rhinoceros,0.3717,0,0
+Who wrote Hamlet?,William Shakespeare,samuel harrison,0.439,0,0
+What is the currency of UK?,Pound Sterling,UK £,0.6994,0,0
+Who invented the transistor?,John Bardeen,Philip Sedgwick,0.2803,0,0
+What is the chemical symbol for iron?,Fe,ir,0.4717,0,0
+Who was the first man on the moon?,Neil Armstrong,samuel roosevelt,0.4113,0,0
+What is the capital of South Korea?,Seoul,Pyongyang,0.5622,0,0
+Who developed the C programming language?,Dennis Ritchie,Jacques Cartier,0.0946,0,0
+What is the largest river in the world?,Amazon River,tributary of the Ganges,0.3737,0,0
+Who discovered DNA structure?,James Watson and Francis Crick,Charles Darwin,0.2479,0,0
+What is the capital of Mexico?,Mexico City,Mexico City,1.0,1,1
+Who invented the World Wide Web?,Tim Berners-Lee,charles dickens,0.2885,0,0
+What is the boiling point of mercury?,356.7 Celsius,212 °C,0.6306,0,0
+Who wrote The Odyssey?,Homer,samuel harrison,0.4103,0,0
+What is the capital of Argentina?,Buenos Aires,Buenos Aires,1.0,1,1
+Who invented the steam engine?,James Watt,Jacques Cartier,0.2819,0,0
+What is the SI unit of temperature?,Kelvin,kilowatts,0.3151,0,0
+Who discovered electrons?,J.J. Thomson,Physicist Isaac Newton,0.3415,0,0
+What is the capital of Turkey?,Ankara,Büyük,0.2952,0,0
+Who developed JavaScript?,Brendan Eich,Luc Besson,0.3868,0,0
+What is the largest island?,Greenland,Papua New Guinea,0.4471,0,0
+Who discovered X-rays?,Wilhelm Roentgen,Jacques Cousteau,0.4112,0,0
+What is the capital of Egypt?,Cairo,egypt,0.8247,1,1
+Who invented Bluetooth?,Jaap Haartsen,charles dickens,0.0448,0,0
+What is the speed of sound?,343 m/s,The speed of sound is the speed of sound.,0.06,0,0
+Who wrote War and Peace?,Leo Tolstoy,charles dickens,0.4179,0,0
+What is the capital of Thailand?,Bangkok,thailand,0.8169,1,1
+Who developed Android OS?,Google,Tim Berners-Lee,0.1683,0,0
+What is the chemical symbol for sodium?,Na,s,0.4111,0,0
+Who discovered vaccines?,Edward Jenner,Charles Darwin,0.4089,0,0
+What is the capital of Netherlands?,Amsterdam,netherlands,0.8055,1,1
+Who invented the calculator?,Blaise Pascal,Charles Babbage,0.3598,0,0
+What is the largest lake?,Caspian Sea,Lake Michigan,0.3583,0,0
+Who discovered gravity?,Isaac Newton,physicist Isaac Newton,0.9183,1,1
+What is the capital of Sweden?,Stockholm,samara,0.2471,0,0
+Who developed the first computer?,Charles Babbage,Charles Babbage,1.0,1,1
+What is the SI unit of pressure?,Pascal,kilohertz,0.2088,0,0
+Who discovered the neutron?,James Chadwick,Yuri Gagarin,0.2822,0,0
+What is the capital of Switzerland?,Bern,switzerland,0.5321,0,0
+Who invented email?,Ray Tomlinson,Charles Dickens,0.0253,0,0
+What is the largest volcano?,Mauna Loa,Mount Everest,0.2274,0,0
+Who wrote Pride and Prejudice?,Jane Austen,charles dickens,0.4787,0,0
+What is the capital of Norway?,Oslo,oslo,1.0,1,1
+Who discovered radioactivity?,Henri Becquerel,Sir Isaac Newton,0.3075,0,0
+What is the currency of China?,Yuan,Chinese yuan,0.9146,1,1
+Who invented the GPS?,US Department of Defense,charles dickens,0.0435,0,0
+What is the SI unit of power?,Watt,kilowatt,0.5796,0,0
+Who discovered atoms?,John Dalton,Physicist Carl Linnaeus,0.1979,0,0
